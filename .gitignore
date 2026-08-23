@@ -23,3 +23,15 @@ dist-ssr
 *.sln
 *.sw?
 /.idea
+.cursor
+.ai
+.arts
+.claude
+.codeartsdoer
+/.vscode
+/.idea
+/.ollamassist
+/.qwen
+/.sdd
+/.vscode
+/.ollamassist
